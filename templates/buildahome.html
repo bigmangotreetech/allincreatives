@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All in creatives</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Video Header Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand logo-animation" href="/">
+                <div class="logo">
+                    <img src="{{ url_for('static', filename='All in Assets/All in_black bg logo.jpg') }}" alt="All in creatives" width="120">
+                </div>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Campaign Hero Section -->
+    <section class="campaign-hero-section">
+        <div class="campaign-video-container">
+            <video class="campaign-video">
+                <source src="{{ url_for('static', filename='All in Assets/Build A Home Film 01.mov') }}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-play-overlay" style="width: 200px; height: 200px;">
+                <div class="play-button">
+                    <img src="{{ url_for('static', filename='All in Assets/Pngs/play button.png') }}" alt="play" width="100%">
+                </div>
+            </div>
+            <div class="video-overlay-content">
+                <div class="video-text-overlay">
+                    <h1 class="video-title">Build A Home</h1>
+                    <h2 class="video-subtitle">Banni Let's Build A Home</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Content Section -->
+    <section class="campaign-content-section">
+        <div class="container">
+            <!-- The Problem Section -->
+            <div class="campaign-section">
+                <div class="campaign-text-section">
+                    <h2 class="campaign-heading scribblett-font position-relative">
+                        The <span class="underline-after">Problem</span>
+                    </h2>
+                    <div class="campaign-content">
+                        <div class="campaign-content-item futura-light-font">Build a Home onboarded a new ambassador. Yay!</div>
+                        <div class="campaign-content-item futura-light-font">It's Rahul freakin' Dravid. Yay!</div>
+                        <div class="campaign-content-item futura-light-font">Ok well...</div>
+                        <div class="yellow-cirlce-around-container position-relative">
+                            <div class="campaign-content-item futura-light-font yellow-cirlce-around">Now <span class="">what?</span></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Insight Section -->
+            <div class="campaign-section">
+                <div class="campaign-video-frame">
+                    <video class="section-video"  loop>
+                        <source src="{{ url_for('static', filename='All in Assets/Build A Home Film 02.mov') }}" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-play-overlay">
+                        <div class="play-button">
+                            <img src="{{ url_for('static', filename='All in Assets/Pngs/play button.png') }}" alt="play" width="100%">
+                        </div>
+                    </div>
+                </div>
+                <div class="campaign-text-section">
+                    <h2 class="campaign-heading scribblett-font position-relative">
+                        The <span class="underline-after">Insight</span>
+                    </h2>
+                    <div class="campaign-content">
+                        <div class="campaign-content-item futura-light-font">Rahul Dravid is nicknamed the Wall of Indian cricket.</div>
+                        <div class="campaign-content-item futura-light-font">Mainly for two reasons.</div>
+                        <div class="campaign-content-item futura-light-font">One... his defence is unmatched and he holds down the fort like no other.</div>
+                        <div class="campaign-content-item futura-light-font">Two...it'll take a fort, an army and then some, to possibly impress the man.</div>
+                    </div>
+                </div>
+                <div class="campaign-text-section">
+                    <h2 class="campaign-heading scribblett-font position-relative">
+                        The <span class="underline-after">Solution</span>
+                    </h2>
+                    <div class="campaign-content">
+                        <div class="campaign-content-item futura-light-font">Build A Home prides itself on having the most impressive RTBs in the category.</div>
+                        <div class="campaign-content-item futura-light-font">Rahul Dravid is 
+                            <span class=" position-relative">
+                            <span class="underline-after">not easily</span> 
+                            <span class="yellow-cirlce-around-container position-relative"><span class="yellow-cirlce-around">impressed.</span></span>
+                        </div>
+                        <div class="campaign-content-item scribblett-font font-weight-bold">Let the games begin</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Solution Section -->
+            <div class="campaign-section" style="margin-bottom: 0;">
+                <div class="campaign-video-frame" style="margin-bottom: 0;">
+                    <video class="section-video"  loop>
+                        <source src="{{ url_for('static', filename='All in Assets/Build A Home Film 03.mov') }}" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-play-overlay">
+                        <div class="play-button">
+                            <img src="{{ url_for('static', filename='All in Assets/Pngs/play button.png') }}" alt="play" width="100 %">
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title text-white">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle text-white">Let's create something amazing together</p>
+            </div>
+
+            <div class="contact-info text-center text-white mt-5">
+                Write to us at <br> <a href="mailto:hello@weareallin.in" class="what-if-finale">info@allincreatives.com</a>
+            </div>
+            
+            <!-- Flash Messages -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <!-- <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div> -->
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+            
+            <!-- Contact Form -->
+            <!-- <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contactForm" action="{{ url_for('contact') }}" method="POST" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <input type="text" class="form-control custom-input" id="name" name="name" placeholder="Your Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <input type="email" class="form-control custom-input" id="email" name="email" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="form-group">
+                                <input type="text" class="form-control custom-input" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="form-group">
+                                <textarea class="form-control custom-input" id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-submit">
+                                Send Message
+                                <span class="arrow">→</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div> -->
+            
+            <div class="contact-info text-center mt-5">
+                <div class="social-links mt-4">
+                    <a href="https://www.linkedin.com/company/weareallin/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://www.instagram.com/all_in_creatives/" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
+

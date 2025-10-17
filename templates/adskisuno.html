@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All in creatives</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Video Header Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand logo-animation" href="/">
+                <div class="logo">
+                    <img src="{{ url_for('static', filename='All in Assets/All in_black bg logo.jpg') }}" alt="All in creatives" width="120">
+                </div>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Campaign Hero Section -->
+    <section class="campaign-hero-section">
+        <div class="campaign-video-container">
+            <img src="{{ url_for('static', filename='All in Assets/ads-ki-suno.png') }}" alt="Ads Ki Suno" class="work-image img-fluid campaign-thumbnail">
+            <video class="campaign-video" style="display: none;">
+                <source src="{{ url_for('static', filename='All in Assets/ads-ki-suno.mov') }}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-play-overlay" style="width: 200px; height: 200px;">
+                <div class="play-button">
+                    <img src="{{ url_for('static', filename='All in Assets/Pngs/play button.png') }}" alt="play" width="100%">
+                </div>
+            </div>
+            <div class="video-overlay-content">
+                <div class="video-text-overlay">
+                    <h1 class="video-title">Ads Ki Suno</h1>
+                    <h2 class="video-subtitle">Bandhan Mutual Fund</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Content Section -->
+    <section class="campaign-content-section">
+        <div class="container">
+            <!-- The Problem Section -->
+            <div class="campaign-section">
+                <div class="campaign-text-section">
+                    <h2 class="campaign-heading scribblett-font position-relative">
+                        The <span class="underline-after">Problem</span>
+                    </h2>
+                    <div class="campaign-content">
+                        <div class="campaign-content-item futura-light-font">The festive season tests many things. Family dynamics. Diets. Card skills.</div>
+                        <div class="campaign-content-item futura-light-font">But more detrimentally, your bank account.</div>
+                        <div class="campaign-content-item futura-light-font">The culprit? Sales, discounts and ads that you can't seem to escape.</div>
+                        <div class="yellow-cirlce-around-container position-relative">
+                            <div class="campaign-content-item futura-light-font yellow-cirlce-around yc-1">Believe us, we've tried.</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Insight Section -->
+            <div class="campaign-section">
+                <div class="campaign-text-section">
+                    <h2 class="campaign-heading scribblett-font position-relative">
+                        The <span class="underline-after">Insight</span>
+                    </h2>
+                    <div class="campaign-content">
+                        <div class="campaign-content-item futura-light-font">Every sale ad gives you 9999 reasons to shop.</div>
+                        <div class="campaign-content-item futura-light-font">Cars at 99999, TVs at 9999, shoes at 999, your bank balance at 9.</div>
+                    </div>
+                </div>
+                <div class="campaign-text-section">
+                    <h2 class="campaign-heading scribblett-font position-relative">
+                        The <span class="underline-after">Solution</span>
+                    </h2>
+                    <div class="campaign-content">
+                        <div class="campaign-content-item futura-light-font">What if every sale ad was actually selling you something else?</div>
+                        <div class="campaign-content-item futura-light-font">A warning. A disclaimer. A solution to your impulse to shop.</div>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title text-white">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle text-white">Let's create something amazing together</p>
+            </div>
+
+            <div class="contact-info text-center text-white mt-5">
+                Write to us at <br> <a href="mailto:hello@weareallin.in" class="what-if-finale">info@allincreatives.com</a>
+            </div>
+            
+            <!-- Flash Messages -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <!-- <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div> -->
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+            
+            <!-- Contact Form -->
+            <!-- <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contactForm" action="{{ url_for('contact') }}" method="POST" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <input type="text" class="form-control custom-input" id="name" name="name" placeholder="Your Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <input type="email" class="form-control custom-input" id="email" name="email" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="form-group">
+                                <input type="text" class="form-control custom-input" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="form-group">
+                                <textarea class="form-control custom-input" id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-submit">
+                                Send Message
+                                <span class="arrow">→</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div> -->
+            
+            <div class="contact-info text-center mt-5">
+                <div class="social-links mt-4">
+                    <a href="https://www.linkedin.com/company/weareallin/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://www.instagram.com/all_in_creatives/" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All in creatives</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand logo-animation" href="#">
+                <div class="logo">
+                    <img src="{{ url_for('static', filename='All in Assets/All in_black bg logo.jpg') }}" alt="All in creatives" width="120">
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-hover" href="#work">Work</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-hover" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container text-center">
+                <video class="hero-video" autoplay muted playsinline>
+                    <source src="{{ url_for('static', filename='All in Assets/Motion graphics/logo animation.mp4') }}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <!-- <a href="#work" class="btn btn-custom fade-in-up-delay-2">Explore Our Work</a> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- What If Section -->
+    <section class="what-if-section" id="what-if">
+        <div class="container">
+            <div class="what-if-content dunbar-tall-ultra-font">
+                <p class="what-if-text fade-in-on-scroll">A creative, a client and a partner walk into a website.</p>
+                
+                <p class="what-if-text fade-in-on-scroll">Sounds like a <span class="position-relative"><span class="underline-after w-95" style="width: 95%">premise?</span></span><br>
+                Well, that's what we are building.<br>
+                A premise.<br>
+                A <span class="scribblett-font">what if ?</span></p>
+                
+                <p class="what-if-text fade-in-on-scroll">What if, <br> as 
+                    <span class="yellow-cirlce-around-container position-relative"><span class="yellow-cirlce-around">creatives,</span></span>
+                    there was least resistance between you having an <span class="scribblett-font">idea</span> and putting it out in the world?<br>
+                A <span class="position-relative"><span class="underline-after ua-1">permission-less</span></span> ecosystem for your creativity.</p>
+                
+                <p class="what-if-text fade-in-on-scroll">What if, <br> as partners, you could be part of a place that thrives on <span class="position-relative"><span class="">collaboration?</span></span><br>
+                A place that credits <span class="scribblett-font">equally,</span>
+                <span class="position-relative"><span class="underline-after ua-1">
+                    celebrates equally.
+                </span></span>
+                
+                <p class="what-if-text fade-in-on-scroll"><span class="scribblett-font">What if, <br> </span> as clients, you could work with creatives, whose hunger to <span class="scribblett-font">express</span> is already fed every single day?<br>
+                So that creativity is used wisely. To <span class="scribblett-font">solve</span> your problem.<br>
+                Not just for the sake of it.</p>
+                
+                <p class="what-if-text fade-in-on-scroll"><span class="scribblett-font">What if, <br></span> a <span class="scribblett-font ">creative</span> company was made of <span class="scribblett-font">creative,</span> by creatives, for creatives, to do just <span class="scribblett-font">that - creative?</span></p>
+                
+                <p class="what-if-text fade-in-on-scroll">Turns out to find out what if,<br>
+                we had to found it. <span class="smiley-face">😊</span></p>
+                
+                <p class="what-if-finale yellow-cirlce-around-container fade-in-on-scroll">We are all in.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Work Section -->
+    <section class="work-section" id="work">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="position-relative"><span class="underline-after ua-1">Work</span></span></h2>
+                <!-- <p class="section-subtitle">Put your ad here</p> -->
+            </div>
+            
+            <div class="work-items row">
+                <a href="{{ url_for('buildahome') }}" class="work-item col-12 col-md-6 mb-4 fade-in-on-scroll" data-index="1">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='All in Assets/buildahome.png') }}" alt="Build A Home" class="work-image img-fluid">
+                        <div class="image-overlay"></div>
+                        <div class="image-text-overlay">
+                            <h1 class="overlay-title">Banni, Let's Build A Home</h1>
+                            <h3 class="overlay-subtitle">Buildahome</h3>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="{{ url_for('adskisuno') }}" class="work-item col-12 col-md-6 mb-4 fade-in-on-scroll" data-index="2">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='All in Assets/ads-ki-suno.png') }}" alt="Ads Ki Suno" class="work-image img-fluid">
+                        <div class="image-overlay"></div>
+                        <div class="image-text-overlay">
+                            <h1 class="overlay-title">Ads Ki Suno</h1>
+                            <h3 class="overlay-subtitle">Bandhan Mutual Fund</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title text-white">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle text-white">Let's create something amazing together</p>
+            </div>
+
+            <div class="contact-info text-center text-white mt-5">
+                Write to us at <br> <a href="mailto:hello@weareallin.in" class="what-if-finale">info@allincreatives.com</a>
+            </div>
+            
+            <!-- Flash Messages -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <!-- <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div> -->
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+            
+            <!-- Contact Form -->
+            <!-- <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contactForm" action="{{ url_for('contact') }}" method="POST" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <input type="text" class="form-control custom-input" id="name" name="name" placeholder="Your Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="form-group">
+                                    <input type="email" class="form-control custom-input" id="email" name="email" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="form-group">
+                                <input type="text" class="form-control custom-input" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="form-group">
+                                <textarea class="form-control custom-input" id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-submit">
+                                Send Message
+                                <span class="arrow">→</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div> -->
+            
+            <div class="contact-info text-center mt-5">
+                <div class="social-links mt-4">
+                    <a href="https://www.linkedin.com/company/weareallin/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://www.instagram.com/all_in_creatives/" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <div class="container text-center">
+        </div>
+    </footer> -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+

@@ -1,0 +1,100 @@
+Package Report
+
+-----------------------------------------------------------------------------
+Document:
+Name: All in_logo_just logo.ai
+Color Mode: RGB color
+Color Profile: sRGB IEC61966-2.1
+Ruler Units: pixels
+Artboard Dimensions: 1971 px x 4710 px
+Show Images in Outline Mode: OFF
+Highlight Substituted Fonts: OFF
+Highlight Substituted Glyphs: OFF
+Preserve Text Editability
+Simulate Colored Paper: OFF
+
+-----------------------------------------------------------------------------
+Spot Color Objects:
+
+-----------------------------------------------------------------------------
+Missing Fonts:NONE
+
+-----------------------------------------------------------------------------
+Protected Fonts that were not packaged:
+DunbarTall Ultra (Adobe Fonts)
+Futura 100 Medium (Adobe Fonts)
+
+-----------------------------------------------------------------------------
+Fonts:
+scribblett (TrueType)
+Helvetica Neue Light Italic (TrueType)
+Helvetica Neue (TrueType)
+Helvetica Neue Medium (TrueType)
+Helvetica Neue Bold (TrueType)
+Helvetica Neue Bold Italic (TrueType)
+Poppins Regular (OTF)
+Helvetica Neue Thin (TrueType)
+
+-----------------------------------------------------------------------------
+Embedded Fonts:
+NONE
+
+-----------------------------------------------------------------------------
+Missing Links:
+NONE
+
+-----------------------------------------------------------------------------
+Linked Images:
+
+/Users/riyapanchal/Desktop/Screenshot 2025-10-17 at 2.37.28AM
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 13971K, 2526 by 1416 pixels
+Dimensions: 1969.424 by 1104 points 
+Resolution: 92.348 by 92.348 pixels per inch
+
+
+/Users/riyapanchal/Desktop/Screenshot 2025-10-17 at 3.16.09AM 1
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 14002K, 2528 by 1418 pixels
+Dimensions: 1971 by 1125 points 
+Resolution: 92.347 by 90.752 pixels per inch
+
+
+/Users/riyapanchal/Desktop/Screenshot 2025-10-17 at 3.15.42AM
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 13971K, 2526 by 1416 pixels
+Dimensions: 1971 by 1107 points 
+Resolution: 92.274 by 92.098 pixels per inch
+
+
+/Users/riyapanchal/Desktop/Screenshot 2025-10-17 at 3.15.42AM
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 13971K, 2526 by 1416 pixels
+Dimensions: 1962 by 1098 points 
+Resolution: 92.697 by 92.852 pixels per inch
+
+
+/Users/riyapanchal/Desktop/Screenshot 2025-10-17 at 3.16.09AM 1
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 14002K, 2528 by 1418 pixels
+Dimensions: 1967.225 by 1115.691 points 
+Resolution: 92.524 by 91.509 pixels per inch
+
+
+/Users/riyapanchal/Desktop/Screenshot 2025-10-17 at 2.37.28AM
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 13971K, 2526 by 1416 pixels
+Dimensions: 1965.648 by 1098 points 
+Resolution: 92.525 by 92.852 pixels per inch
